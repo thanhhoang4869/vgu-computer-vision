@@ -2,3 +2,12 @@
 
 /* Course identity and group members */
 .top{justify-content:flex-end;height:76px}.hero{padding-top:35px;padding-bottom:55px}.identity{background:#f8e4ed}.avatar{width:112px;height:112px;font-size:36px;background:#e9b4ce;color:#613448}.profile-photo{width:144px;height:144px;object-fit:cover;border-radius:50%;border:4px solid #fff7fa;display:block}.grid{margin-bottom:55px}.team{grid-column:1/-1;border-top:1px solid var(--line);margin-top:22px;padding-top:20px}.team h4{font-size:14px;margin:0 0 15px;font-weight:600}.team ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.team li{display:flex;align-items:flex-start;gap:10px;padding:14px;background:#fff7fa;border:1px solid var(--line);border-radius:8px;min-width:0}.team-number{font-size:11px;color:var(--green);padding-top:3px}.team strong{display:block;font-size:13px;font-weight:600;overflow-wrap:anywhere}.team a,.team-pending{display:block;font-size:11px;margin-top:5px;overflow-wrap:anywhere}.team a{color:var(--green);text-decoration:underline;text-underline-offset:3px}.team-pending{color:var(--muted)}.card:last-child .resources{grid-row:2/4}.card:last-child .meta{align-self:end}@media(max-width:900px){.team ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.top{height:65px}.hero{padding-top:20px}.team{width:100%}.profile-photo{width:128px;height:128px}}@media(max-width:380px){.team ul{grid-template-columns:1fr}}
+
+/* Soft rose polka dots across the page background. */
+body {
+  background-color: var(--paper);
+  background-image: radial-gradient(circle, #e9bdd0 1px, transparent 1.5px);
+  background-size: 24px 24px;
+  background-position: 12px 12px;
+}
+@media print { body { background-image: none; } }
