@@ -28,4 +28,4 @@ Current result pages are explicitly marked as scaffolds. No measurements, experi
 
 ## Profile and group members
 
-Edit the four entries in `team` in `site.json` to set each member’s name and GitHub URL, then run `python build.py`. Empty entries display a placeholder. Place the profile picture at `docs/assets/ava_pixar.png` and rebuild to display it as a circle. Existing assignment result pages are preserved.
+Edit the four entries in `team` in `site.json` to set each member’s name and GitHub URL, then run `python build.py`. Empty entries display a placeholder. Place the profile picture at `docs/ava_pixar.png` and rebuild to display it as a circle. Existing assignment result pages are preserved.
