@@ -13,9 +13,6 @@ def shell(title, body, prefix=''):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Computer Vision &amp; Perceptive AI assignment portfolio of Hoàng Như Thanh."><title>{e(title)} · CV &amp; Perceptive AI</title><link rel="stylesheet" href="{prefix}style.css"></head>
 <body><a class="skip" href="#main">Skip to content</a><header class="top"><span>Vietnamese-German University</span><span>2026–27</span></header>{body}<footer><span>Hoàng Như Thanh · Vietnamese-German University</span><span>Computer Vision &amp; Perceptive AI · 2026–27</span></footer></body></html>'''
 
-photo = config.get('profile_image', '')
-portrait = (f'<img class="avatar profile-photo" src="{e(photo, quote=True)}" alt="Hoàng Như Thanh" width="144" height="144">'
-            if photo and (out / photo).is_file() else '<div class="avatar" aria-hidden="true">HT</div>')
 team_items = []
 for i, member in enumerate(config.get('team', []), 1):
     name = member.get('name') or f'Team member {i}'
@@ -23,10 +20,10 @@ for i, member in enumerate(config.get('team', []), 1):
     parsed = urlparse(landing_page)
     if landing_page and (parsed.scheme != 'https' or not parsed.hostname or not parsed.hostname.endswith('.github.io')):
         raise ValueError('Team landing pages must use HTTPS GitHub Pages URLs')
-    profile = (f'<a href="{e(landing_page, quote=True)}" aria-label="Visit {e(name, quote=True)}’s course page">Course page <span aria-hidden="true">↗</span></a>'
+    profile = (f'<a href="{e(landing_page, quote=True)}" aria-label="Visit {e(name, quote=True)}’s course page">Course page</a>'
                if landing_page else '<span class="team-pending">Course page · To be added</span>')
     team_items.append(f'<li><strong>{e(name)}</strong><span>{e(parsed.hostname or "")}</span>{profile}</li>')
-team = '<section id="team" class="team"><h2>Team members</h2><div class="team-head" aria-hidden="true"><span>Member</span><span>Website</span><span>Link</span></div><ul>' + ''.join(team_items) + '</ul></section>'
+team = '<section id="team" class="team"><h2>Team members</h2><ul>' + ''.join(team_items) + '</ul></section>'
 cards = []
 group_cards = []
 for a in config['assignments']:
@@ -39,7 +36,7 @@ for a in config['assignments']:
         if url:
             if not (url.startswith('https://') or (not ':' in url and not url.startswith('//'))):
                 raise ValueError('Use HTTPS or relative URLs')
-            links.append(f'<a class="resource" href="{e(url, quote=True)}">{label} <span aria-hidden="true">↗</span></a>')
+            links.append(f'<a class="resource" href="{e(url, quote=True)}">{label}</a>')
         elif key == 'results':
             links.append(f'<a class="resource" href="{ident.lower()}/index.html">Results <span class="draft">Draft</span></a>')
         else:
@@ -61,7 +58,7 @@ body = f'''<main id="main">
     <nav class="section-nav" aria-label="Page sections"><a href="#assignments">Assignments</a><a href="#group">Group project</a><a href="#team">Team</a></nav>
   </div>
   <aside class="identity" aria-label="Student profile">
-    <div class="profile-heading">{portrait}<h2>{e(config['name'])}</h2></div>
+    <div class="profile-heading"><h2>{e(config['name'])}</h2></div>
     <dl><div><dt>Student ID</dt><dd>{e(config['student_id'])}</dd></div><div><dt>University</dt><dd>Vietnamese-German University</dd></div></dl>
     <a class="profile-link" href="https://github.com/thanhhoang4869"><span>GitHub</span><span>@thanhhoang4869</span></a>
   </aside>
