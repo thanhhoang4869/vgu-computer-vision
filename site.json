@@ -1,5 +1,5 @@
 {
-  "name": "Hoang Nhu Thanh",
+  "name": "Hoàng Như Thanh",
   "student_id": "21026043",
   "assignments": [
     {
@@ -60,10 +60,12 @@
     {
       "id": "Group",
       "title": "Group project",
-      "summary": "",
+      "summary": "Durian leaf disease recognition",
       "deadline": "Deadline to be confirmed",
       "weight": "See group brief",
-      "links": {},
+      "links": {
+        "results": "https://dtuan39.github.io/durian-leaf-disease-recognition/"
+      },
       "requirements": [
         "Add the project topic, team, scope, schedule, and requirements after reading the separate group brief.",
         "Publish results, PDF report, code, and video links here when available."
@@ -72,20 +74,20 @@
   ],
   "team": [
     {
-      "name": "Hoang Nhu Thanh",
-      "github": "https://github.com/thanhhoang4869"
+      "name": "Hoàng Như Thanh",
+      "landing_page": "https://thanhhoang4869.github.io/vgu-computer-vision/"
     },
     {
-      "name": "",
-      "github": ""
+      "name": "Nguyễn Đăng Tuấn",
+      "landing_page": "https://dtuan39.github.io/VGU_ComputerVision-PerceptiveAI/"
     },
     {
-      "name": "",
-      "github": ""
+      "name": "Nguyễn Trần Tuấn Anh",
+      "landing_page": "https://nttuananh2004.github.io"
     },
     {
-      "name": "",
-      "github": ""
+      "name": "Trần Quốc Cường",
+      "landing_page": "https://quoccuong1109.github.io/"
     }
   ],
   "profile_image": "ava_pixar.png"
